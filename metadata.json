@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: CivicPulse",
+  "description": "A collaborative platform for citizens to report, verify, track, and resolve community issues powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
